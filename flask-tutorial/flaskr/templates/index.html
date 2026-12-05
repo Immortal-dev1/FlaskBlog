@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block header %}
+  <h1>{% block title %}Início{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+  {% if g.user %}
+    <p>Você está logado como <b>{{ g.user['username'] }}</b>.</p>
+  {% else %}
+    <p>Você não está logado. Cadastre-se ou entre pelo menu.</p>
+  {% endif %}
+{% endblock %}
